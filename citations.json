@@ -1,12 +1,12 @@
 {
   "stats": {
-    "total_citations": 1991,
+    "total_citations": 1992,
     "h_index": 20
   },
   "articles": [
     {
       "title": "An optoelectronic synapse based on α-In2Se3 with controllable temporal dynamics for multimode and multiscale reservoir computing",
-      "citations": 601
+      "citations": 602
     },
     {
       "title": "Multilayer Reservoir Computing Based on Ferroelectric α‐In2Se3 for Hierarchical Information Processing",
