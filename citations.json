@@ -1,12 +1,12 @@
 {
   "stats": {
-    "total_citations": 2003,
+    "total_citations": 2007,
     "h_index": 20
   },
   "articles": [
     {
       "title": "An optoelectronic synapse based on α-In2Se3 with controllable temporal dynamics for multimode and multiscale reservoir computing",
-      "citations": 606
+      "citations": 607
     },
     {
       "title": "Multilayer Reservoir Computing Based on Ferroelectric α‐In2Se3 for Hierarchical Information Processing",
@@ -14,7 +14,7 @@
     },
     {
       "title": "Reconfigurable in-sensor processing based on a multi-phototransistor–one-memristor array",
-      "citations": 187
+      "citations": 188
     },
     {
       "title": "Spike Encoding with Optic Sensory Neurons Enable a Pulse Coupled Neural Network for Ultraviolet Image Segmentation",
@@ -26,7 +26,7 @@
     },
     {
       "title": "One‐phototransistor‐one‐memristor Array with High‐linearity Light‐tunable Weight for Optic Neuromorphic Computing",
-      "citations": 97
+      "citations": 98
     },
     {
       "title": "Physically transient threshold switching device based on magnesium oxide for security application",
@@ -106,7 +106,7 @@
     },
     {
       "title": "HZO/HSO superlattice ReFET array integrating optical sensing for neuromorphic vision computing",
-      "citations": 10
+      "citations": 11
     },
     {
       "title": "A nitride-based non-volatile memory enabled by electric-field-induced phase transition",
