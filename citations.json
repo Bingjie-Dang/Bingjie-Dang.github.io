@@ -1,6 +1,6 @@
 {
   "stats": {
-    "total_citations": 2017,
+    "total_citations": 2018,
     "h_index": 20
   },
   "articles": [
@@ -14,7 +14,7 @@
     },
     {
       "title": "Reconfigurable in-sensor processing based on a multi-phototransistor–one-memristor array",
-      "citations": 190
+      "citations": 191
     },
     {
       "title": "Spike Encoding with Optic Sensory Neurons Enable a Pulse Coupled Neural Network for Ultraviolet Image Segmentation",
